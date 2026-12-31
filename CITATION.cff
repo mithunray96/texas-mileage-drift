@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its tables, please cite it as below."
+title: "Consistency filtering and mileage drift in Texas crash data: code and derived tables"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Ray
+    given-names: Mithun
+    affiliation: Texas State University
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - linear referencing
+  - crash data
+  - network screening
+  - data cleaning
+  - selection bias
+  - empirical Bayes
+abstract: >-
+  Code and derived tables for a study of how deleting inconsistent crash records affects highway safety
+  screening in Texas, with a tool that finds which roadway inventory a crash file follows and reports
+  what a consistency filter would remove. Individual crash records and TxDOT roadway files are not included.
