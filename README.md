@@ -58,7 +58,9 @@ Code: MIT (`LICENSE`). Derived tables and figures: CC BY 4.0 (`LICENSE-DATA.md`)
 
 ## Citation
 
-See `CITATION.cff`, or use the "Cite this repository" button on GitHub.
+Ray, M. (2026). *Consistency filtering and mileage drift in Texas crash data: code and derived tables* (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25824121
+
+See also `CITATION.cff`, or use the "Cite this repository" button on GitHub.
 
 ## Disclaimer
 

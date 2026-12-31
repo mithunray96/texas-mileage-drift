@@ -3,6 +3,9 @@ message: "If you use this software or its tables, please cite it as below."
 title: "Consistency filtering and mileage drift in Texas crash data: code and derived tables"
 type: software
 version: 1.0.0
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25824121
+repository-code: "https://github.com/mithunray96/texas-mileage-drift"
 authors:
   - family-names: Ray
     given-names: Mithun
