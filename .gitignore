@@ -1,0 +1,17 @@
+# Raw data must stay out of the repository
+raw/
+my_list*.csv
+*TxDOT_roads_*.jsonl.gz
+*.pkl
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+report/
+mileage_report/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
