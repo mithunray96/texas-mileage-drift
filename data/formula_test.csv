@@ -1,0 +1,46 @@
+inventory,applied_to,system,shifted_miles,corrected_pct,unshifted_miles,unshifted_broken_miles,within_003_after_pct,within_003_before_pct
+2018,every route,All,18436.0,40.1,54233.3,16046.3,62.7,74.6
+2018,every route,IH,3072.6,52.9,382.3,13.7,57.7,11.1
+2018,every route,US,7690.1,29.1,3879.6,3114.1,26.0,33.5
+2018,every route,SH,4452.7,42.2,9566.5,5823.5,40.1,68.2
+2018,every route,FM,2448.0,53.4,35334.6,5998.9,81.1,93.5
+2018,re-based routes only,All,18436.0,39.7,54233.3,3793.5,79.5,74.6
+2018,re-based routes only,IH,3072.6,49.7,382.3,13.7,54.9,11.1
+2018,re-based routes only,US,7690.1,32.4,3879.6,1690.4,40.5,33.5
+2018,re-based routes only,SH,4452.7,41.0,9566.5,1698.8,69.1,68.2
+2018,re-based routes only,FM,2448.0,47.3,35334.6,320.2,95.7,93.5
+2018,re-based + one tie point,All,18436.0,68.7,54233.3,3361.1,87.4,74.6
+2018,re-based + one tie point,IH,3072.6,84.9,382.3,46.8,85.2,11.1
+2018,re-based + one tie point,US,7690.1,55.8,3879.6,2035.1,53.0,33.5
+2018,re-based + one tie point,SH,4452.7,66.9,9566.5,914.2,83.0,68.2
+2018,re-based + one tie point,FM,2448.0,85.4,35334.6,316.2,98.2,93.5
+2020,every route,All,14573.4,39.1,58203.2,19265.8,61.3,80.0
+2020,every route,IH,2771.8,57.1,687.1,293.3,57.1,19.9
+2020,every route,US,5777.7,17.6,5804.6,4980.1,15.9,50.1
+2020,every route,SH,3595.7,46.6,10438.2,6502.4,40.0,74.4
+2020,every route,FM,1951.0,60.9,35867.6,6179.7,81.6,94.8
+2020,re-based routes only,All,14573.4,39.9,58203.2,4551.6,81.7,80.0
+2020,re-based routes only,IH,2771.8,56.4,687.1,13.7,64.7,19.9
+2020,re-based routes only,US,5777.7,20.4,5804.6,2202.8,41.3,50.1
+2020,re-based routes only,SH,3595.7,50.7,10438.2,1905.2,73.8,74.4
+2020,re-based routes only,FM,1951.0,55.1,35867.6,278.2,96.9,94.8
+2020,re-based + one tie point,All,14573.4,68.4,58203.2,3537.7,88.8,80.0
+2020,re-based + one tie point,IH,2771.8,86.4,687.1,14.3,88.7,19.9
+2020,re-based + one tie point,US,5777.7,50.5,5804.6,2358.3,54.9,50.1
+2020,re-based + one tie point,SH,3595.7,72.5,10438.2,894.6,86.6,74.4
+2020,re-based + one tie point,FM,1951.0,84.6,35867.6,226.9,98.6,94.8
+2021,every route,All,9208.4,38.5,63656.6,24289.2,58.9,87.4
+2021,every route,IH,1175.6,43.9,2288.3,1903.5,26.0,66.1
+2021,every route,US,3838.4,18.9,7751.9,6871.2,13.9,66.9
+2021,every route,SH,2465.1,49.3,11608.1,7535.1,37.6,82.5
+2021,every route,FM,1388.4,68.4,36445.6,6548.8,81.5,96.3
+2021,re-based routes only,All,9208.4,40.5,63656.6,4485.7,86.3,87.4
+2021,re-based routes only,IH,1175.6,43.9,2288.3,13.7,80.6,66.1
+2021,re-based routes only,US,3838.4,23.6,7751.9,2277.6,55.0,66.9
+2021,re-based routes only,SH,2465.1,56.7,11608.1,1877.8,79.1,82.5
+2021,re-based routes only,FM,1388.4,60.3,36445.6,165.6,98.1,96.3
+2021,re-based + one tie point,All,9208.4,64.7,63656.6,3450.5,90.8,87.4
+2021,re-based + one tie point,IH,1175.6,76.0,2288.3,0.0,91.9,66.1
+2021,re-based + one tie point,US,3838.4,43.8,7751.9,2386.8,60.8,66.9
+2021,re-based + one tie point,SH,2465.1,76.5,11608.1,891.9,89.5,82.5
+2021,re-based + one tie point,FM,1388.4,89.2,36445.6,128.2,99.3,96.3
